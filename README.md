@@ -1,15 +1,3 @@
-15<br>VS Code and Premiere Pro ❤️<br>
-
-OS and Setup Specs:
-- Windows 11
-- Ubunutu
-- acer monitors
-- keyboard
-- Logitech mouse
-- samsung ssd
-- corsair ram (i think)
-- and more :D
-
 <img src="premierepro.png" width="50" height="50"> <img src="photoshop.png" width="50" height="50"> <img src="python.png" width="50" height="50"> 
 
 ## what i use
